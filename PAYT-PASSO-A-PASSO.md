@@ -4,7 +4,7 @@
 
 ## 1. Produtos
 
-Todos: produto digital, categoria Educacional, garantia de 7 dias, imagem 1024x1024. A Payt pede descrição com pelo menos 200 caracteres.
+Todos: produto digital, categoria Educacional, garantia de 7 dias, imagem 1024x1024 (`produto-checkout`). A Payt pede descrição com pelo menos 200 caracteres.
 
 | Nome na Payt (use exatamente este) | Preço | Descrição na fatura |
 |---|---|---|
@@ -36,7 +36,7 @@ Ligue Cartão, Pix e Boleto em cada bump. Sem isso a Payt não salva. No checkou
 O site já tem `/oferta-especial`, `/ultima-chance` e `/obrigado`.
 
 - **Compra com um clique:** use a página de upsell da própria Payt, com o texto abaixo.
-- **Páginas do site:** redirecione o pós-compra para `https://SEU-DOMINIO/oferta-especial` e coloque os checkouts em `NEXT_PUBLIC_UPSELL_URL` e `NEXT_PUBLIC_DOWNSELL_URL`. A pessoa paga de novo, o que costuma reduzir a aceitação.
+- **Páginas do site:** redirecione o pós-compra para `https://desafio-pernas-de-verao.vercel.app/oferta-especial` e coloque os checkouts em `NEXT_PUBLIC_UPSELL_URL` e `NEXT_PUBLIC_DOWNSELL_URL`. A pessoa paga de novo, o que costuma reduzir a aceitação.
 
 Upsell na Payt: "{first_name}, e depois do dia 28? O Verão Completo traz mais 8 semanas de treinos de 10 minutos, com pernas, braços e core. R$ 27, pagamento único. O acesso chega por e-mail."
 
@@ -46,11 +46,13 @@ Tirei do modelo da skill a frase "oferta liberada só nesta página". Só use se
 
 ## 4. Checkout
 
+O modelo é o último checkout criado na conta. Estude e anote a configuração dele antes, sem editar nada, e duplique se a Payt permitir. A lista abaixo é a reserva, para o que o modelo não definir:
+
 - Layout BlackWhite no computador e no celular
 - Cartão e Pix ligados, boleto desligado, Pix com 24 horas
 - Tema branco e banner 980x360 (`banner-checkout` em IMAGENS-CHATGPT.md)
 - Os dois order bumps e o upsell ligados
-- O seu Pixel, com o evento Compra e a API de Conversões
+- Campo de Pixel vazio por enquanto. Quando tiver o ID, cole no campo de Pixel do checkout, com o evento Compra ligado. Não use o Pixel do modelo
 - Sem contador, sem notificação de compra e sem prova social falsa
 - O script do checkout da Vó esconde nome e CPF. O nosso e-mail funciona sem o nome
 
@@ -60,7 +62,7 @@ Depois de salvar, recarregue e confira tudo.
 
 1. Em `.env`, defina `WEBHOOK_SECRET` com uma chave longa. Gere com `openssl rand -hex 32`.
 2. Na Payt, crie o postback do evento de compra paga para:
-   `https://SEU-DOMINIO/api/webhook?chave=SUA_CHAVE`
+   `https://desafio-pernas-de-verao.vercel.app/api/webhook?chave=SUA_CHAVE`
 3. Preencha `PRODUTOS_MAP` com os códigos dos produtos.
 4. Faça uma compra de teste com o seu cartão e confira no e-mail: link, nível, PDF e order bumps.
 

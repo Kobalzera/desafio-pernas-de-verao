@@ -94,12 +94,21 @@ A resposta sobre dor no joelho nunca vai para o pixel nem para a URL da página.
 
 ## Deploy na Vercel
 
-1. Suba o projeto para um repositório no GitHub.
-2. Na Vercel, importe o repositório. O framework é detectado sozinho.
-3. Cadastre as variáveis de `.env.example` em Settings, Environment Variables.
-4. Faça o deploy e conecte o domínio.
-5. Ligue o webhook seguindo PAYT-PASSO-A-PASSO.md.
-6. Faça uma compra de teste antes de anunciar.
+No ar em https://desafio-pernas-de-verao.vercel.app (projeto `desafio-pernas-de-verao`).
+
+O projeto **ainda não está ligado ao GitHub**: enviar código não publica nada. O deploy atual baixa um commit fixo do repositório público, então deixa de compilar do zero se o repositório ficar privado. Para resolver os dois pontos:
+
+1. Na Vercel, abra o projeto, depois Settings, Git.
+2. Instale o app da Vercel no GitHub e conecte `Kobalzera/desafio-pernas-de-verao`.
+3. Em Settings, Build and Deployment, desligue o Install Command personalizado (`sh baixar.sh`).
+
+Depois disso, cada envio para `main` publica sozinho.
+
+### Trocar o Pixel de exemplo
+
+1. Na Vercel: projeto, Settings, Environment Variables, `NEXT_PUBLIC_PIXEL_ID`. Troque `000000000000000` pelo seu ID e salve.
+2. Em Deployments, abra o menu do último deploy e clique em Redeploy. Sem isso o ID antigo continua no site.
+3. Na Payt, cole o mesmo ID no campo de Pixel do checkout.
 
 ## Testes
 

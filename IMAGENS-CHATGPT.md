@@ -1,6 +1,6 @@
 # Imagens para gerar no ChatGPT
 
-Status: 0 de 25 imagens prontas. ✅ pronta, ⬜ falta. Para atualizar os status: `npm run lista-imagens`.
+Status: 0 de 26 imagens prontas. ✅ pronta, ⬜ falta. Para atualizar os status: `npm run lista-imagens`.
 
 ## Como fazer
 
@@ -27,6 +27,7 @@ Status: 0 de 25 imagens prontas. ✅ pronta, ⬜ falta. Para atualizar os status
 | ⬜ | `mockup-proximas-4-semanas.png` | `public/img/` | Downsell | 1600x1200 |
 | ⬜ | `bump-abdomen.png` | `public/img/` | Order bump 1, no checkout | 600x600 |
 | ⬜ | `bump-mini-band.png` | `public/img/` | Order bump 2, no checkout | 600x600 |
+| ⬜ | `produto-checkout.png` | `public/img/` | Imagem do produto na Payt | 1024x1024 |
 | ⬜ | `banner-checkout.png` | `public/img/` | Topo do checkout da Payt | 980x360 |
 | ⬜ | `compartilhamento.png` | `public/img/` | Prévia do link (WhatsApp, redes) | 1200x630 |
 | ⬜ | `c01-dez-minutos-feed.png` | `criativos/` | Criativo 1, estático | 1080x1350 |
@@ -118,6 +119,12 @@ Crie uma imagem na proporção 600x600. O boneco em prancha com os antebraços n
 
 ```text
 Crie uma imagem na proporção 600x600. O boneco de frente, em agachamento, com um elástico circular verde-petróleo acima dos joelhos, em fundo azul-piscina claro. Boneco 3D articulado, de corpo neutro e cabeça lisa sem rosto, com regata azul-piscina, bermuda coral e tênis escuro. Ilustração 3D limpa, com luz suave de fim de tarde vinda da esquerda e sombra leve. Paleta: coral #FF6B5B, areia #F7E9D7, azul-piscina #2EC4B6 e verde-petróleo escuro #0F3D3E. Texto na imagem, em português, com fonte sem serifa bem grossa e legível: “Mini band”. Não escreva mais nada. Sem rostos de pessoas reais, sem logos de marcas, sem marca d'água. Não mostre comparação de corpos.
+```
+
+### produto-checkout.png
+
+```text
+Crie uma imagem na proporção 1024x1024. O boneco agachando com os braços à frente, centralizado, na frente de um grande sol cor de areia, em fundo azul-piscina liso. Boneco 3D articulado, de corpo neutro e cabeça lisa sem rosto, com regata azul-piscina, bermuda coral e tênis escuro. Ilustração 3D limpa, com luz suave de fim de tarde vinda da esquerda e sombra leve. Paleta: coral #FF6B5B, areia #F7E9D7, azul-piscina #2EC4B6 e verde-petróleo escuro #0F3D3E. Texto na imagem, em português, com fonte sem serifa bem grossa e legível: “Desafio Pernas de Verão” no topo. Não escreva mais nada. Sem rostos de pessoas reais, sem logos de marcas, sem marca d'água. Não mostre comparação de corpos.
 ```
 
 ### banner-checkout.png
