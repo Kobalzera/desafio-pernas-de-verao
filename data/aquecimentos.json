@@ -1,0 +1,6 @@
+[
+{"id":"marcha","nome":"Marcha no lugar","segundos":30,"passos":["Marche no lugar, balançando os braços."]},
+{"id":"circulo-quadril","nome":"Círculos com o quadril","segundos":30,"passos":["Mãos na cintura, faça círculos lentos. Inverta na metade."]},
+{"id":"balanco-perna","nome":"Balanço de perna","segundos":30,"passos":["Mão na parede, balance uma perna para a frente e para trás. Troque na metade."]},
+{"id":"bracos-cima","nome":"Braços para cima","segundos":30,"passos":["Suba os braços puxando o ar e desça soltando."]}
+]

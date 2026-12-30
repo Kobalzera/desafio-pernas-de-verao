@@ -1,0 +1,9 @@
+[
+{"id":"along-quadriceps","nome":"Frente da coxa em pé","lados":true,"passos":["Com a mão na parede, segure o pé atrás do corpo.","Aproxime os joelhos e mantenha o tronco reto."],"joelho":"Se dobrar o joelho incomodar, faça deitada de lado e puxe menos."},
+{"id":"along-posterior","nome":"Parte de trás da coxa com toalha","lados":true,"passos":["Deitada de costas, passe uma toalha na sola do pé.","Suba a perna até sentir alongar, sem dor."],"joelho":"Mantenha o joelho levemente dobrado."},
+{"id":"along-figura4","nome":"Glúteo em figura 4","lados":true,"passos":["Deitada de costas, cruze um tornozelo sobre a outra coxa.","Traga a coxa de baixo na direção do peito."],"joelho":"Faça com o pé de baixo no chão."},
+{"id":"along-flexor","nome":"Flexor do quadril","lados":true,"passos":["Um joelho no chão, sobre uma toalha, e o outro pé à frente.","Contraia o glúteo de trás e leve o quadril um pouco à frente."],"joelho":"Faça em pé, com um passo longo para trás."},
+{"id":"along-panturrilha","nome":"Panturrilha na parede","lados":true,"passos":["Mãos na parede, uma perna atrás, estendida.","Pressione o calcanhar de trás no chão."],"joelho":"Diminua o passo se precisar."},
+{"id":"along-borboleta","nome":"Borboleta","lados":false,"passos":["Sentada, junte as solas dos pés.","Alongue a coluna para cima e deixe os joelhos descerem sozinhos."],"joelho":"Afaste os pés do corpo e apoie almofadas embaixo dos joelhos."},
+{"id":"along-lombar","nome":"Joelhos ao peito","lados":false,"passos":["Deitada de costas, abrace as pernas por trás das coxas.","Respire fundo e solte a lombar no chão."],"joelho":"Segure por trás das coxas, nunca pela frente do joelho."}
+]

@@ -1,0 +1,25 @@
+{
+"treino5":{"titulo":"Treino de 5 minutos","sub":"Para os dias sem tempo","intro":"Fez os 5 minutos, o dia conta. Marque no calendário e siga em frente amanhã.","aquecimento":["marcha"],"aquecimentoSegundos":30,"fimSegundos":30,"fim":"Solte os braços e respire fundo, em pé, até o tempo acabar.",
+ "versoes":[
+ {"nome":"Em pé, na sala","quando":"Sem espaço para deitar.","circuito":["agachamento-livre","extensao-em-pe","panturrilha","abducao-em-pe"],"joelho":["bom-dia","extensao-em-pe","panturrilha","abducao-em-pe"]},
+ {"nome":"No tapete","quando":"Para o fim do dia, sem barulho.","circuito":["ponte-gluteo","abducao-deitada","ponte-marcha","prancha"],"joelho":["ponte-gluteo","abducao-deitada","ponte-marcha","prancha"]},
+ {"nome":"Ao lado da cama","quando":"Para fazer assim que acordar.","circuito":["agachamento-cadeira","bom-dia","ponte-gluteo","inseto-morto"],"joelho":["bom-dia","ponte-isometrica","ponte-gluteo","inseto-morto"]}
+ ]},
+"motivacao":{"titulo":"Playlist e roteiro de motivação","sub":"Carnaval em 6 semanas",
+ "intro":"São 28 dias de desafio e 2 semanas de folga para imprevistos. Se faltar menos tempo para a sua data, comece hoje e siga a ordem das semanas.",
+ "semanas":[
+ {"nome":"Semana 1: marcar o horário","acao":"Escolha um horário fixo e deixe o tapete à vista na noite anterior.","frase":"Hoje são só 10 minutos."},
+ {"nome":"Semana 2: proteger o horário","acao":"Avise em casa que esses 10 minutos são seus. Deixe o celular no modo avião, só com o timer.","frase":"Eu já comecei. Agora é continuar."},
+ {"nome":"Semana 3: passar pelo cansaço","acao":"É quando muita gente para. Nos dias difíceis, faça o treino de 5 minutos em vez de pular.","frase":"Cinco minutos contam."},
+ {"nome":"Semana 4: fechar o desafio","acao":"Agende o dia 28 e refaça o teste. Compare só com o seu dia 1.","frase":"Eu contra o meu dia 1."},
+ {"nome":"Semana 5: repor o que faltou","acao":"Faça os dias que ficaram sem marcar. Se completou tudo, repita a semana de que mais gostou.","frase":"Atrasar não é desistir."},
+ {"nome":"Semana 6: manter para a festa","acao":"Três treinos na semana bastam para manter o ritmo. Durma bem e beba água.","frase":"Eu cumpri o que combinei comigo."}
+ ],
+ "playlist":[
+ {"momento":"Aquecimento (2 min)","ritmo":"100 a 115 BPM","clima":"Música que você canta junto: pagode, MPB animada, pop leve."},
+ {"momento":"Circuito (7 min)","ritmo":"125 a 140 BPM","clima":"Axé, funk, frevo, eletrônica. Duas músicas cobrem o circuito."},
+ {"momento":"Alongamento (1 min)","ritmo":"60 a 80 BPM","clima":"Algo calmo, para a respiração baixar."}
+ ],
+ "playlistComo":"Monte a sua em 5 minutos: crie uma playlist no aplicativo que você já usa, busque pelo ritmo (por exemplo, \"130 BPM\") e escolha 2 músicas de aquecimento, 8 de circuito e 2 de alongamento.",
+ "linkPlaylist":""}
+}

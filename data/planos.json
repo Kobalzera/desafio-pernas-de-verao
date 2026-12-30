@@ -1,0 +1,2855 @@
+{
+ "aviso": "Rascunho: revisar com profissional de educação física (CREF) antes de vender.",
+ "niveis": {
+  "1": {
+   "nome": "Nível 1",
+   "resumo": "Para quem está começando ou voltando. Mais pausa e versões com apoio.",
+   "dias": [
+    {
+     "dia": 1,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Faça o teste antes do treino. Hoje reserve uns 15 minutos.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 1",
+     "comTeste": true,
+     "trabalho": 30,
+     "descanso": 30,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-gluteo",
+      "abducao-deitada",
+      "panturrilha",
+      "prancha",
+      "ponte-gluteo",
+      "agachamento-livre"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-gluteo",
+      "abducao-deitada",
+      "panturrilha",
+      "prancha",
+      "ponte-gluteo",
+      "agachamento-cadeira"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 2,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Dor muscular leve no dia seguinte é comum. Dor em articulação é sinal para parar.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 2",
+     "comTeste": false,
+     "trabalho": 30,
+     "descanso": 30,
+     "versao": "facil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "ponte-gluteo",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "panturrilha",
+      "perdigueiro",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "ponte-gluteo",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "panturrilha",
+      "inseto-morto",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 3,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Deixe o tapete no lugar do treino. Um passo a menos amanhã.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 3",
+     "comTeste": false,
+     "trabalho": 30,
+     "descanso": 30,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "abducao-deitada",
+      "ponte-gluteo",
+      "ostra",
+      "panturrilha",
+      "agachamento-livre",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "ponte-gluteo",
+      "ostra",
+      "panturrilha",
+      "agachamento-cadeira",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 4,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Descanso também conta. Alongue sem pressa.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 5,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Conte 1 segundo parada no alto da ponte.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 4",
+     "comTeste": false,
+     "trabalho": 30,
+     "descanso": 30,
+     "versao": "facil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "bom-dia",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-livre",
+      "abducao-deitada",
+      "inseto-morto",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "inseto-morto",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 6,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Se errar a ordem, siga assim mesmo.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 5",
+     "comTeste": false,
+     "trabalho": 30,
+     "descanso": 30,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "extensao-lombar",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "extensao-lombar",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 7,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Primeira semana fechada. Marque no calendário da geladeira.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 8,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Semana nova, exercícios novos. Leia as instruções antes de ligar o timer.",
+     "tipo": "treino",
+     "titulo": "Força, treino 1",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "facil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "afundo-tras",
+      "coice",
+      "isometria-parede",
+      "ponte-unilateral",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "ponte-isometrica",
+      "ponte-abertura",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 9,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "No afundo, passo longo. É ele que protege o joelho.",
+     "tipo": "treino",
+     "titulo": "Força, treino 2",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "afundo-tras",
+      "coice",
+      "agachamento-sumo",
+      "abducao-em-pe",
+      "ponte-unilateral",
+      "isometria-parede",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "abducao-em-pe",
+      "abducao-deitada",
+      "ponte-abertura",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 10,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Respire na parte difícil. Prender o ar cansa mais.",
+     "tipo": "treino",
+     "titulo": "Força, treino 3",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "coice",
+      "panturrilha-sumo",
+      "afundo-tras",
+      "aducao-deitada",
+      "isometria-parede"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "panturrilha",
+      "extensao-em-pe",
+      "aducao-deitada",
+      "ponte-isometrica"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 11,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Aproveite para beber água e deixar a roupa de amanhã separada.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 12,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Se o tempo apertar, faça o treino de 5 minutos. O dia conta.",
+     "tipo": "treino",
+     "titulo": "Força, treino 4",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "isometria-parede",
+      "afundo-tras",
+      "ponte-unilateral",
+      "agachamento-sumo",
+      "coice",
+      "extensao-em-pe",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "ponte-abertura",
+      "abducao-em-pe",
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 13,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Na parede, desça só até onde consegue respirar bem.",
+     "tipo": "treino",
+     "titulo": "Força, treino 5",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "afundo-tras",
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "coice",
+      "isometria-parede",
+      "bom-dia",
+      "extensao-lombar"
+     ],
+     "circuitoJoelho": [
+      "extensao-em-pe",
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "ponte-isometrica",
+      "bom-dia",
+      "extensao-lombar"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 14,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Metade do desafio. Olhe quantos dias você já marcou.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 15,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "40 segundos de trabalho, 20 de pausa. Comece mais devagar do que acha que precisa.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 1",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "afundo-alternado",
+      "fire-hydrant",
+      "ponte-marcha",
+      "agachamento-pausa",
+      "panturrilha",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "bom-dia",
+      "ostra",
+      "ponte-marcha",
+      "ponte-isometrica",
+      "panturrilha",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 16,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Qualidade antes de velocidade.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 2",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "ponte-abertura",
+      "agachamento-curto",
+      "fire-hydrant",
+      "passada-lateral",
+      "ponte-isometrica",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-abertura",
+      "ponte-marcha",
+      "ostra",
+      "abducao-em-pe",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 17,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "No avião, olhe para um ponto fixo no chão.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 3",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "facil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "fire-hydrant",
+      "afundo-alternado",
+      "aviao",
+      "ponte-marcha",
+      "panturrilha-sumo",
+      "inseto-morto"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "ostra",
+      "bom-dia",
+      "ponte-gluteo",
+      "ponte-marcha",
+      "panturrilha",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 18,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Muita gente para nesta semana. Alongar hoje já é continuar.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 19,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Fire hydrant: abra só até onde o quadril não gira.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 4",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "passada-lateral",
+      "ponte-abertura",
+      "agachamento-pausa",
+      "coice",
+      "afundo-alternado",
+      "fire-hydrant",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "bom-dia",
+      "ostra",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 20,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Convide alguém da casa para fazer junto.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 5",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "facil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "agachamento-curto",
+      "fire-hydrant",
+      "ponte-isometrica",
+      "agachamento-pausa",
+      "aviao",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-marcha",
+      "ostra",
+      "ponte-isometrica",
+      "ponte-gluteo",
+      "bom-dia",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 21,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Três semanas. Amanhã começa a última.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 22,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Mais tempo de trabalho, menos pausa. Use a versão mais fácil quando precisar.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 1",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "afundo-tras",
+      "ponte-unilateral",
+      "fire-hydrant",
+      "isometria-parede",
+      "agachamento-pausa",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "extensao-em-pe",
+      "ponte-abertura",
+      "ostra",
+      "ponte-isometrica",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 23,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Compare com a semana 1: o mesmo exercício já é outro.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 2",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "facil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-marcha",
+      "afundo-alternado",
+      "coice",
+      "panturrilha",
+      "abducao-deitada",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-marcha",
+      "bom-dia",
+      "extensao-em-pe",
+      "panturrilha",
+      "abducao-deitada",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 24,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Mantenha o ritmo até o último bloco.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 3",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "passada-lateral",
+      "ponte-unilateral",
+      "fire-hydrant",
+      "agachamento-curto",
+      "ponte-abertura",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "abducao-em-pe",
+      "ponte-abertura",
+      "ostra",
+      "ponte-marcha",
+      "ponte-abertura",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 25,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Alongue com calma e durma bem hoje.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 26,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Penúltimo treino. Capriche na técnica.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 4",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "facil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "agachamento-sumo",
+      "ponte-gluteo",
+      "aviao",
+      "isometria-parede",
+      "coice",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "abducao-em-pe",
+      "ponte-gluteo",
+      "bom-dia",
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 27,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Último circuito. Amanhã é dia de teste.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 5",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "facil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-unilateral",
+      "afundo-tras",
+      "panturrilha-sumo",
+      "fire-hydrant",
+      "agachamento-pausa",
+      "inseto-morto"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "panturrilha",
+      "ostra",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 28,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Refaça o teste do dia 1, nas mesmas condições, e compare só com você.",
+     "tipo": "teste",
+     "titulo": "Teste final",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "nome": "Nível 2",
+   "resumo": "Para quem já se movimenta um pouco. Versão completa dos exercícios.",
+   "dias": [
+    {
+     "dia": 1,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Faça o teste antes do treino. Hoje reserve uns 15 minutos.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 1",
+     "comTeste": true,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-gluteo",
+      "abducao-deitada",
+      "panturrilha",
+      "prancha",
+      "ponte-gluteo",
+      "agachamento-livre"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-gluteo",
+      "abducao-deitada",
+      "panturrilha",
+      "prancha",
+      "ponte-gluteo",
+      "agachamento-cadeira"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 2,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Dor muscular leve no dia seguinte é comum. Dor em articulação é sinal para parar.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 2",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "padrao",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "ponte-gluteo",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "panturrilha",
+      "perdigueiro",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "ponte-gluteo",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "panturrilha",
+      "inseto-morto",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 3,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Deixe o tapete no lugar do treino. Um passo a menos amanhã.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 3",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "abducao-deitada",
+      "ponte-gluteo",
+      "ostra",
+      "panturrilha",
+      "agachamento-livre",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "ponte-gluteo",
+      "ostra",
+      "panturrilha",
+      "agachamento-cadeira",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 4,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Descanso também conta. Alongue sem pressa.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 5,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Conte 1 segundo parada no alto da ponte.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 4",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "padrao",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "bom-dia",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-livre",
+      "abducao-deitada",
+      "inseto-morto",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "inseto-morto",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 6,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Se errar a ordem, siga assim mesmo.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 5",
+     "comTeste": false,
+     "trabalho": 35,
+     "descanso": 25,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "extensao-lombar",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "extensao-lombar",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 7,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Primeira semana fechada. Marque no calendário da geladeira.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 8,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Semana nova, exercícios novos. Leia as instruções antes de ligar o timer.",
+     "tipo": "treino",
+     "titulo": "Força, treino 1",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "afundo-tras",
+      "coice",
+      "isometria-parede",
+      "ponte-unilateral",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "ponte-isometrica",
+      "ponte-abertura",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 9,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "No afundo, passo longo. É ele que protege o joelho.",
+     "tipo": "treino",
+     "titulo": "Força, treino 2",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "afundo-tras",
+      "coice",
+      "agachamento-sumo",
+      "abducao-em-pe",
+      "ponte-unilateral",
+      "isometria-parede",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "abducao-em-pe",
+      "abducao-deitada",
+      "ponte-abertura",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 10,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Respire na parte difícil. Prender o ar cansa mais.",
+     "tipo": "treino",
+     "titulo": "Força, treino 3",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "coice",
+      "panturrilha-sumo",
+      "afundo-tras",
+      "aducao-deitada",
+      "isometria-parede"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "panturrilha",
+      "extensao-em-pe",
+      "aducao-deitada",
+      "ponte-isometrica"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 11,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Aproveite para beber água e deixar a roupa de amanhã separada.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 12,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Se o tempo apertar, faça o treino de 5 minutos. O dia conta.",
+     "tipo": "treino",
+     "titulo": "Força, treino 4",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "isometria-parede",
+      "afundo-tras",
+      "ponte-unilateral",
+      "agachamento-sumo",
+      "coice",
+      "extensao-em-pe",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "ponte-abertura",
+      "abducao-em-pe",
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 13,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Na parede, desça só até onde consegue respirar bem.",
+     "tipo": "treino",
+     "titulo": "Força, treino 5",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "afundo-tras",
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "coice",
+      "isometria-parede",
+      "bom-dia",
+      "extensao-lombar"
+     ],
+     "circuitoJoelho": [
+      "extensao-em-pe",
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "ponte-isometrica",
+      "bom-dia",
+      "extensao-lombar"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 14,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Metade do desafio. Olhe quantos dias você já marcou.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 15,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "40 segundos de trabalho, 20 de pausa. Comece mais devagar do que acha que precisa.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 1",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "afundo-alternado",
+      "fire-hydrant",
+      "ponte-marcha",
+      "agachamento-pausa",
+      "panturrilha",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "bom-dia",
+      "ostra",
+      "ponte-marcha",
+      "ponte-isometrica",
+      "panturrilha",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 16,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Qualidade antes de velocidade.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 2",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "ponte-abertura",
+      "agachamento-curto",
+      "fire-hydrant",
+      "passada-lateral",
+      "ponte-isometrica",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-abertura",
+      "ponte-marcha",
+      "ostra",
+      "abducao-em-pe",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 17,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "No avião, olhe para um ponto fixo no chão.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 3",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "fire-hydrant",
+      "afundo-alternado",
+      "aviao",
+      "ponte-marcha",
+      "panturrilha-sumo",
+      "inseto-morto"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "ostra",
+      "bom-dia",
+      "ponte-gluteo",
+      "ponte-marcha",
+      "panturrilha",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 18,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Muita gente para nesta semana. Alongar hoje já é continuar.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 19,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Fire hydrant: abra só até onde o quadril não gira.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 4",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "passada-lateral",
+      "ponte-abertura",
+      "agachamento-pausa",
+      "coice",
+      "afundo-alternado",
+      "fire-hydrant",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "bom-dia",
+      "ostra",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 20,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Convide alguém da casa para fazer junto.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 5",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "padrao",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "agachamento-curto",
+      "fire-hydrant",
+      "ponte-isometrica",
+      "agachamento-pausa",
+      "aviao",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-marcha",
+      "ostra",
+      "ponte-isometrica",
+      "ponte-gluteo",
+      "bom-dia",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 21,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Três semanas. Amanhã começa a última.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 22,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Mais tempo de trabalho, menos pausa. Use a versão mais fácil quando precisar.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 1",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "afundo-tras",
+      "ponte-unilateral",
+      "fire-hydrant",
+      "isometria-parede",
+      "agachamento-pausa",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "extensao-em-pe",
+      "ponte-abertura",
+      "ostra",
+      "ponte-isometrica",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 23,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Compare com a semana 1: o mesmo exercício já é outro.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 2",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "padrao",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-marcha",
+      "afundo-alternado",
+      "coice",
+      "panturrilha",
+      "abducao-deitada",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-marcha",
+      "bom-dia",
+      "extensao-em-pe",
+      "panturrilha",
+      "abducao-deitada",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 24,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Mantenha o ritmo até o último bloco.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 3",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "passada-lateral",
+      "ponte-unilateral",
+      "fire-hydrant",
+      "agachamento-curto",
+      "ponte-abertura",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "abducao-em-pe",
+      "ponte-abertura",
+      "ostra",
+      "ponte-marcha",
+      "ponte-abertura",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 25,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Alongue com calma e durma bem hoje.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 26,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Penúltimo treino. Capriche na técnica.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 4",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "padrao",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "agachamento-sumo",
+      "ponte-gluteo",
+      "aviao",
+      "isometria-parede",
+      "coice",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "abducao-em-pe",
+      "ponte-gluteo",
+      "bom-dia",
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 27,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Último circuito. Amanhã é dia de teste.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 5",
+     "comTeste": false,
+     "trabalho": 45,
+     "descanso": 15,
+     "versao": "padrao",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-unilateral",
+      "afundo-tras",
+      "panturrilha-sumo",
+      "fire-hydrant",
+      "agachamento-pausa",
+      "inseto-morto"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "panturrilha",
+      "ostra",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 28,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Refaça o teste do dia 1, nas mesmas condições, e compare só com você.",
+     "tipo": "teste",
+     "titulo": "Teste final",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "nome": "Nível 3",
+   "resumo": "Para quem treina com frequência. Pausas menores e versões mais intensas.",
+   "dias": [
+    {
+     "dia": 1,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Faça o teste antes do treino. Hoje reserve uns 15 minutos.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 1",
+     "comTeste": true,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-gluteo",
+      "abducao-deitada",
+      "panturrilha",
+      "prancha",
+      "ponte-gluteo",
+      "agachamento-livre"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-gluteo",
+      "abducao-deitada",
+      "panturrilha",
+      "prancha",
+      "ponte-gluteo",
+      "agachamento-cadeira"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 2,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Dor muscular leve no dia seguinte é comum. Dor em articulação é sinal para parar.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 2",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "ponte-gluteo",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "panturrilha",
+      "perdigueiro",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "ponte-gluteo",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "panturrilha",
+      "inseto-morto",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 3,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Deixe o tapete no lugar do treino. Um passo a menos amanhã.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 3",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "abducao-deitada",
+      "ponte-gluteo",
+      "ostra",
+      "panturrilha",
+      "agachamento-livre",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "ponte-gluteo",
+      "ostra",
+      "panturrilha",
+      "agachamento-cadeira",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 4,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Descanso também conta. Alongue sem pressa.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 5,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Conte 1 segundo parada no alto da ponte.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 4",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "bom-dia",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-livre",
+      "abducao-deitada",
+      "inseto-morto",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "inseto-morto",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 6,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Se errar a ordem, siga assim mesmo.",
+     "tipo": "treino",
+     "titulo": "Ativação, treino 5",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "extensao-lombar",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-gluteo",
+      "panturrilha",
+      "agachamento-cadeira",
+      "abducao-deitada",
+      "extensao-lombar",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 7,
+     "semana": 1,
+     "tema": "Ativação",
+     "dica": "Primeira semana fechada. Marque no calendário da geladeira.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 8,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Semana nova, exercícios novos. Leia as instruções antes de ligar o timer.",
+     "tipo": "treino",
+     "titulo": "Força, treino 1",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "afundo-tras",
+      "coice",
+      "isometria-parede",
+      "ponte-unilateral",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "ponte-isometrica",
+      "ponte-abertura",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 9,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "No afundo, passo longo. É ele que protege o joelho.",
+     "tipo": "treino",
+     "titulo": "Força, treino 2",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "afundo-tras",
+      "coice",
+      "agachamento-sumo",
+      "abducao-em-pe",
+      "ponte-unilateral",
+      "isometria-parede",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "abducao-em-pe",
+      "abducao-deitada",
+      "ponte-abertura",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 10,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Respire na parte difícil. Prender o ar cansa mais.",
+     "tipo": "treino",
+     "titulo": "Força, treino 3",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "coice",
+      "panturrilha-sumo",
+      "afundo-tras",
+      "aducao-deitada",
+      "isometria-parede"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "panturrilha",
+      "extensao-em-pe",
+      "aducao-deitada",
+      "ponte-isometrica"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 11,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Aproveite para beber água e deixar a roupa de amanhã separada.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 12,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Se o tempo apertar, faça o treino de 5 minutos. O dia conta.",
+     "tipo": "treino",
+     "titulo": "Força, treino 4",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "isometria-parede",
+      "afundo-tras",
+      "ponte-unilateral",
+      "agachamento-sumo",
+      "coice",
+      "extensao-em-pe",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "ponte-abertura",
+      "abducao-em-pe",
+      "extensao-em-pe",
+      "ponte-gluteo",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 13,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Na parede, desça só até onde consegue respirar bem.",
+     "tipo": "treino",
+     "titulo": "Força, treino 5",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "afundo-tras",
+      "agachamento-sumo",
+      "ponte-unilateral",
+      "coice",
+      "isometria-parede",
+      "bom-dia",
+      "extensao-lombar"
+     ],
+     "circuitoJoelho": [
+      "extensao-em-pe",
+      "abducao-em-pe",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "ponte-isometrica",
+      "bom-dia",
+      "extensao-lombar"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 14,
+     "semana": 2,
+     "tema": "Força",
+     "dica": "Metade do desafio. Olhe quantos dias você já marcou.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 15,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "40 segundos de trabalho, 20 de pausa. Comece mais devagar do que acha que precisa.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 1",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "afundo-alternado",
+      "fire-hydrant",
+      "ponte-marcha",
+      "agachamento-pausa",
+      "panturrilha",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "bom-dia",
+      "ostra",
+      "ponte-marcha",
+      "ponte-isometrica",
+      "panturrilha",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 16,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Qualidade antes de velocidade.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 2",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "ponte-abertura",
+      "agachamento-curto",
+      "fire-hydrant",
+      "passada-lateral",
+      "ponte-isometrica",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-abertura",
+      "ponte-marcha",
+      "ostra",
+      "abducao-em-pe",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 17,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "No avião, olhe para um ponto fixo no chão.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 3",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "fire-hydrant",
+      "afundo-alternado",
+      "aviao",
+      "ponte-marcha",
+      "panturrilha-sumo",
+      "inseto-morto"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "ostra",
+      "bom-dia",
+      "ponte-gluteo",
+      "ponte-marcha",
+      "panturrilha",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 18,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Muita gente para nesta semana. Alongar hoje já é continuar.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 19,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Fire hydrant: abra só até onde o quadril não gira.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 4",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "passada-lateral",
+      "ponte-abertura",
+      "agachamento-pausa",
+      "coice",
+      "afundo-alternado",
+      "fire-hydrant",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-abertura",
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "bom-dia",
+      "ostra",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 20,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Convide alguém da casa para fazer junto.",
+     "tipo": "treino",
+     "titulo": "Resistência, treino 5",
+     "comTeste": false,
+     "trabalho": 40,
+     "descanso": 20,
+     "versao": "dificil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "agachamento-curto",
+      "fire-hydrant",
+      "ponte-isometrica",
+      "agachamento-pausa",
+      "aviao",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "ponte-marcha",
+      "ostra",
+      "ponte-isometrica",
+      "ponte-gluteo",
+      "bom-dia",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 21,
+     "semana": 3,
+     "tema": "Resistência",
+     "dica": "Três semanas. Amanhã começa a última.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 22,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Mais tempo de trabalho, menos pausa. Use a versão mais fácil quando precisar.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 1",
+     "comTeste": false,
+     "trabalho": 50,
+     "descanso": 10,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "bracos-cima",
+      "circulo-quadril",
+      "balanco-perna"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "afundo-tras",
+      "ponte-unilateral",
+      "fire-hydrant",
+      "isometria-parede",
+      "agachamento-pausa",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "extensao-em-pe",
+      "ponte-abertura",
+      "ostra",
+      "ponte-isometrica",
+      "ponte-gluteo",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 23,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Compare com a semana 1: o mesmo exercício já é outro.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 2",
+     "comTeste": false,
+     "trabalho": 50,
+     "descanso": 10,
+     "versao": "dificil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "agachamento-sumo",
+      "ponte-marcha",
+      "afundo-alternado",
+      "coice",
+      "panturrilha",
+      "abducao-deitada",
+      "prancha-lateral"
+     ],
+     "circuitoJoelho": [
+      "abducao-em-pe",
+      "ponte-marcha",
+      "bom-dia",
+      "extensao-em-pe",
+      "panturrilha",
+      "abducao-deitada",
+      "prancha-lateral"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-panturrilha"
+     ]
+    },
+    {
+     "dia": 24,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Mantenha o ritmo até o último bloco.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 3",
+     "comTeste": false,
+     "trabalho": 50,
+     "descanso": 10,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-pausa",
+      "passada-lateral",
+      "ponte-unilateral",
+      "fire-hydrant",
+      "agachamento-curto",
+      "ponte-abertura",
+      "perdigueiro"
+     ],
+     "circuitoJoelho": [
+      "ponte-isometrica",
+      "abducao-em-pe",
+      "ponte-abertura",
+      "ostra",
+      "ponte-marcha",
+      "ponte-abertura",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-posterior",
+      "along-borboleta"
+     ]
+    },
+    {
+     "dia": 25,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Alongue com calma e durma bem hoje.",
+     "tipo": "descanso",
+     "titulo": "Descanso com alongamento",
+     "segundosPorAlongamento": 80,
+     "alongamento": [
+      "along-quadriceps",
+      "along-posterior",
+      "along-figura4",
+      "along-flexor",
+      "along-panturrilha",
+      "along-borboleta",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 26,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Penúltimo treino. Capriche na técnica.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 4",
+     "comTeste": false,
+     "trabalho": 50,
+     "descanso": 10,
+     "versao": "dificil",
+     "aquecimento": [
+      "bracos-cima",
+      "marcha",
+      "balanco-perna",
+      "circulo-quadril"
+     ],
+     "circuito": [
+      "afundo-alternado",
+      "agachamento-sumo",
+      "ponte-gluteo",
+      "aviao",
+      "isometria-parede",
+      "coice",
+      "prancha"
+     ],
+     "circuitoJoelho": [
+      "bom-dia",
+      "abducao-em-pe",
+      "ponte-gluteo",
+      "bom-dia",
+      "ponte-isometrica",
+      "extensao-em-pe",
+      "prancha"
+     ],
+     "alongamento": [
+      "along-flexor",
+      "along-lombar"
+     ]
+    },
+    {
+     "dia": 27,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Último circuito. Amanhã é dia de teste.",
+     "tipo": "treino",
+     "titulo": "Desafio, treino 5",
+     "comTeste": false,
+     "trabalho": 50,
+     "descanso": 10,
+     "versao": "dificil",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "circuito": [
+      "agachamento-livre",
+      "ponte-unilateral",
+      "afundo-tras",
+      "panturrilha-sumo",
+      "fire-hydrant",
+      "agachamento-pausa",
+      "inseto-morto"
+     ],
+     "circuitoJoelho": [
+      "agachamento-cadeira",
+      "ponte-abertura",
+      "extensao-em-pe",
+      "panturrilha",
+      "ostra",
+      "ponte-isometrica",
+      "inseto-morto"
+     ],
+     "alongamento": [
+      "along-figura4",
+      "along-quadriceps"
+     ]
+    },
+    {
+     "dia": 28,
+     "semana": 4,
+     "tema": "Desafio",
+     "dica": "Refaça o teste do dia 1, nas mesmas condições, e compare só com você.",
+     "tipo": "teste",
+     "titulo": "Teste final",
+     "aquecimento": [
+      "marcha",
+      "circulo-quadril",
+      "balanco-perna",
+      "bracos-cima"
+     ],
+     "alongamento": [
+      "along-quadriceps",
+      "along-lombar"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1970 @@
+{
+ "abdomen-postura": {
+  "titulo": "Abdômen e postura em 7 minutos",
+  "dias": [
+   {
+    "dia": 1,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "gato-vaca",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 2,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "gato-vaca",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 3,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "gato-vaca",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 4,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 5,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "gato-vaca",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 6,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "gato-vaca",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 7,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 8,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "gato-vaca",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 9,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "gato-vaca",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 10,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "gato-vaca",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 11,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 12,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "gato-vaca",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 13,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "gato-vaca",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 14,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 15,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "gato-vaca",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 16,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "gato-vaca",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 17,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "gato-vaca",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 18,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 19,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "gato-vaca",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 20,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "gato-vaca",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 21,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 22,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "gato-vaca",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 23,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "gato-vaca",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 24,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "gato-vaca",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 25,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 26,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Abdômen",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "gato-vaca",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 27,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Postura",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "gato-vaca",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "inclinacao-pelvica"
+    ]
+   },
+   {
+    "dia": 28,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   }
+  ],
+  "aquecimento": false,
+  "material": "Nenhum equipamento."
+ },
+ "mini-band": {
+  "titulo": "Treino com mini band por 28 dias",
+  "dias": [
+   {
+    "dia": 1,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Glúteos",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao"
+    ]
+   },
+   {
+    "dia": 2,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada"
+    ]
+   },
+   {
+    "dia": 3,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Glúteos e costas",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral"
+    ]
+   },
+   {
+    "dia": 4,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 5,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte"
+    ]
+   },
+   {
+    "dia": 6,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Circuito completo",
+    "trabalho": 30,
+    "descanso": 30,
+    "circuito": [
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra"
+    ]
+   },
+   {
+    "dia": 7,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 8,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Glúteos",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento"
+    ]
+   },
+   {
+    "dia": 9,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte"
+    ]
+   },
+   {
+    "dia": 10,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Glúteos e costas",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra"
+    ]
+   },
+   {
+    "dia": 11,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 12,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao"
+    ]
+   },
+   {
+    "dia": 13,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Circuito completo",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao"
+    ]
+   },
+   {
+    "dia": 14,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 15,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Glúteos",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice"
+    ]
+   },
+   {
+    "dia": 16,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao"
+    ]
+   },
+   {
+    "dia": 17,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Glúteos e costas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao"
+    ]
+   },
+   {
+    "dia": 18,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 19,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral"
+    ]
+   },
+   {
+    "dia": 20,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Circuito completo",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento"
+    ]
+   },
+   {
+    "dia": 21,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 22,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Glúteos",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada"
+    ]
+   },
+   {
+    "dia": 23,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "band-ponte",
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral"
+    ]
+   },
+   {
+    "dia": 24,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Glúteos e costas",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "band-ostra",
+     "band-coice",
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento"
+    ]
+   },
+   {
+    "dia": 25,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 26,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "band-abducao",
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra"
+    ]
+   },
+   {
+    "dia": 27,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Circuito completo",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "band-extensao",
+     "band-puxada",
+     "band-passo-lateral",
+     "band-agachamento",
+     "band-ponte",
+     "band-ostra",
+     "band-coice"
+    ]
+   },
+   {
+    "dia": 28,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   }
+  ],
+  "aquecimento": true,
+  "material": "Um elástico circular (mini band), leve ou médio."
+ },
+ "verao-completo": {
+  "titulo": "Verão Completo: mais 8 semanas",
+  "dias": [
+   {
+    "dia": 1,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "agachamento-livre",
+     "ponte-unilateral",
+     "afundo-tras",
+     "fire-hydrant",
+     "agachamento-sumo",
+     "ponte-marcha",
+     "passada-lateral"
+    ]
+   },
+   {
+    "dia": 2,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "flexao-joelhos",
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada"
+    ]
+   },
+   {
+    "dia": 3,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar"
+    ]
+   },
+   {
+    "dia": 4,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 5,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "agachamento-sumo",
+     "rosca-garrafa",
+     "passada-lateral",
+     "remada-curvada",
+     "agachamento-pausa",
+     "flexao-joelhos",
+     "afundo-alternado"
+    ]
+   },
+   {
+    "dia": 6,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "ponte-marcha",
+     "rosca-garrafa",
+     "prancha-lateral",
+     "afundo-alternado",
+     "flexao-parede",
+     "escalador-lento",
+     "ponte-unilateral"
+    ]
+   },
+   {
+    "dia": 7,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 8,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "fire-hydrant",
+     "agachamento-sumo",
+     "ponte-marcha",
+     "passada-lateral",
+     "coice",
+     "agachamento-pausa",
+     "aviao"
+    ]
+   },
+   {
+    "dia": 9,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada",
+     "flexao-parede",
+     "flexao-joelhos",
+     "triceps-parede"
+    ]
+   },
+   {
+    "dia": 10,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto"
+    ]
+   },
+   {
+    "dia": 11,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 12,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "coice",
+     "flexao-parede",
+     "aviao",
+     "triceps-parede",
+     "ponte-abertura",
+     "circulo-bracos",
+     "ponte-unilateral"
+    ]
+   },
+   {
+    "dia": 13,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "agachamento-pausa",
+     "flexao-parede",
+     "extensao-lombar",
+     "ponte-unilateral",
+     "soco-alternado",
+     "abdominal-curto",
+     "agachamento-sumo"
+    ]
+   },
+   {
+    "dia": 14,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 15,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "passada-lateral",
+     "coice",
+     "agachamento-pausa",
+     "aviao",
+     "afundo-alternado",
+     "ponte-abertura",
+     "agachamento-livre"
+    ]
+   },
+   {
+    "dia": 16,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "remada-curvada",
+     "flexao-parede",
+     "flexao-joelhos",
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa"
+    ]
+   },
+   {
+    "dia": 17,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar"
+    ]
+   },
+   {
+    "dia": 18,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 19,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "afundo-alternado",
+     "soco-alternado",
+     "agachamento-livre",
+     "rosca-garrafa",
+     "afundo-tras",
+     "remada-curvada",
+     "agachamento-sumo"
+    ]
+   },
+   {
+    "dia": 20,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "ponte-abertura",
+     "soco-alternado",
+     "inseto-morto",
+     "agachamento-sumo",
+     "desenvolvimento-garrafa",
+     "nadador",
+     "coice"
+    ]
+   },
+   {
+    "dia": 21,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 22,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "aviao",
+     "afundo-alternado",
+     "ponte-abertura",
+     "agachamento-livre",
+     "ponte-unilateral",
+     "afundo-tras",
+     "fire-hydrant"
+    ]
+   },
+   {
+    "dia": 23,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada",
+     "flexao-parede"
+    ]
+   },
+   {
+    "dia": 24,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro"
+    ]
+   },
+   {
+    "dia": 25,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 26,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "ponte-unilateral",
+     "desenvolvimento-garrafa",
+     "fire-hydrant",
+     "flexao-parede",
+     "ponte-marcha",
+     "triceps-parede",
+     "coice"
+    ]
+   },
+   {
+    "dia": 27,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "afundo-tras",
+     "desenvolvimento-garrafa",
+     "toque-calcanhar",
+     "coice",
+     "flexao-joelhos",
+     "toque-ombro",
+     "afundo-alternado"
+    ]
+   },
+   {
+    "dia": 28,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 29,
+    "semana": 5,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "agachamento-livre",
+     "ponte-unilateral",
+     "afundo-tras",
+     "fire-hydrant",
+     "agachamento-sumo",
+     "ponte-marcha",
+     "passada-lateral"
+    ]
+   },
+   {
+    "dia": 30,
+    "semana": 5,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada",
+     "flexao-parede",
+     "flexao-joelhos",
+     "triceps-parede",
+     "soco-alternado"
+    ]
+   },
+   {
+    "dia": 31,
+    "semana": 5,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento"
+    ]
+   },
+   {
+    "dia": 32,
+    "semana": 5,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 33,
+    "semana": 5,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "agachamento-sumo",
+     "flexao-joelhos",
+     "passada-lateral",
+     "soco-alternado",
+     "agachamento-pausa",
+     "rosca-garrafa",
+     "afundo-alternado"
+    ]
+   },
+   {
+    "dia": 34,
+    "semana": 5,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "ponte-marcha",
+     "flexao-joelhos",
+     "perdigueiro",
+     "afundo-alternado",
+     "circulo-bracos",
+     "anjo-parede",
+     "ponte-unilateral"
+    ]
+   },
+   {
+    "dia": 35,
+    "semana": 5,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 36,
+    "semana": 6,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "fire-hydrant",
+     "agachamento-sumo",
+     "ponte-marcha",
+     "passada-lateral",
+     "coice",
+     "agachamento-pausa",
+     "aviao"
+    ]
+   },
+   {
+    "dia": 37,
+    "semana": 6,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "flexao-parede",
+     "flexao-joelhos",
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa"
+    ]
+   },
+   {
+    "dia": 38,
+    "semana": 6,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto"
+    ]
+   },
+   {
+    "dia": 39,
+    "semana": 6,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 40,
+    "semana": 6,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "coice",
+     "circulo-bracos",
+     "aviao",
+     "desenvolvimento-garrafa",
+     "ponte-abertura",
+     "flexao-parede",
+     "ponte-unilateral"
+    ]
+   },
+   {
+    "dia": 41,
+    "semana": 6,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "agachamento-pausa",
+     "circulo-bracos",
+     "escalador-lento",
+     "ponte-unilateral",
+     "remada-curvada",
+     "prancha",
+     "agachamento-sumo"
+    ]
+   },
+   {
+    "dia": 42,
+    "semana": 6,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 43,
+    "semana": 7,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "passada-lateral",
+     "coice",
+     "agachamento-pausa",
+     "aviao",
+     "afundo-alternado",
+     "ponte-abertura",
+     "agachamento-livre"
+    ]
+   },
+   {
+    "dia": 44,
+    "semana": 7,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada",
+     "flexao-parede",
+     "flexao-joelhos"
+    ]
+   },
+   {
+    "dia": 45,
+    "semana": 7,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador"
+    ]
+   },
+   {
+    "dia": 46,
+    "semana": 7,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 47,
+    "semana": 7,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "afundo-alternado",
+     "remada-curvada",
+     "agachamento-livre",
+     "flexao-joelhos",
+     "afundo-tras",
+     "soco-alternado",
+     "agachamento-sumo"
+    ]
+   },
+   {
+    "dia": 48,
+    "semana": 7,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 45,
+    "descanso": 15,
+    "circuito": [
+     "ponte-abertura",
+     "remada-curvada",
+     "abdominal-curto",
+     "agachamento-sumo",
+     "triceps-parede",
+     "prancha-lateral",
+     "coice"
+    ]
+   },
+   {
+    "dia": 49,
+    "semana": 7,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 50,
+    "semana": 8,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 50,
+    "descanso": 10,
+    "circuito": [
+     "aviao",
+     "afundo-alternado",
+     "ponte-abertura",
+     "agachamento-livre",
+     "ponte-unilateral",
+     "afundo-tras",
+     "fire-hydrant"
+    ]
+   },
+   {
+    "dia": 51,
+    "semana": 8,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 50,
+    "descanso": 10,
+    "circuito": [
+     "desenvolvimento-garrafa",
+     "remada-curvada",
+     "flexao-parede",
+     "flexao-joelhos",
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos"
+    ]
+   },
+   {
+    "dia": 52,
+    "semana": 8,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 50,
+    "descanso": 10,
+    "circuito": [
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro"
+    ]
+   },
+   {
+    "dia": 53,
+    "semana": 8,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 54,
+    "semana": 8,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 50,
+    "descanso": 10,
+    "circuito": [
+     "ponte-unilateral",
+     "triceps-parede",
+     "fire-hydrant",
+     "circulo-bracos",
+     "ponte-marcha",
+     "desenvolvimento-garrafa",
+     "coice"
+    ]
+   },
+   {
+    "dia": 55,
+    "semana": 8,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 50,
+    "descanso": 10,
+    "circuito": [
+     "afundo-tras",
+     "triceps-parede",
+     "nadador",
+     "coice",
+     "rosca-garrafa",
+     "extensao-lombar",
+     "afundo-alternado"
+    ]
+   },
+   {
+    "dia": 56,
+    "semana": 8,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   }
+  ],
+  "aquecimento": true,
+  "material": "Duas garrafas de água de 500 ml e uma cadeira firme."
+ },
+ "proximas-4-semanas": {
+  "titulo": "As próximas 4 semanas",
+  "dias": [
+   {
+    "dia": 1,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "agachamento-livre",
+     "ponte-unilateral",
+     "afundo-tras",
+     "fire-hydrant",
+     "agachamento-sumo",
+     "ponte-marcha",
+     "passada-lateral"
+    ]
+   },
+   {
+    "dia": 2,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "flexao-joelhos",
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada"
+    ]
+   },
+   {
+    "dia": 3,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar"
+    ]
+   },
+   {
+    "dia": 4,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 5,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "agachamento-sumo",
+     "rosca-garrafa",
+     "passada-lateral",
+     "remada-curvada",
+     "agachamento-pausa",
+     "flexao-joelhos",
+     "afundo-alternado"
+    ]
+   },
+   {
+    "dia": 6,
+    "semana": 1,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "ponte-marcha",
+     "rosca-garrafa",
+     "prancha-lateral",
+     "afundo-alternado",
+     "flexao-parede",
+     "escalador-lento",
+     "ponte-unilateral"
+    ]
+   },
+   {
+    "dia": 7,
+    "semana": 1,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 8,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "fire-hydrant",
+     "agachamento-sumo",
+     "ponte-marcha",
+     "passada-lateral",
+     "coice",
+     "agachamento-pausa",
+     "aviao"
+    ]
+   },
+   {
+    "dia": 9,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada",
+     "flexao-parede",
+     "flexao-joelhos",
+     "triceps-parede"
+    ]
+   },
+   {
+    "dia": 10,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "prancha-lateral",
+     "perdigueiro",
+     "toque-ombro",
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto"
+    ]
+   },
+   {
+    "dia": 11,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 12,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "coice",
+     "flexao-parede",
+     "aviao",
+     "triceps-parede",
+     "ponte-abertura",
+     "circulo-bracos",
+     "ponte-unilateral"
+    ]
+   },
+   {
+    "dia": 13,
+    "semana": 2,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 35,
+    "descanso": 25,
+    "circuito": [
+     "agachamento-pausa",
+     "flexao-parede",
+     "extensao-lombar",
+     "ponte-unilateral",
+     "soco-alternado",
+     "abdominal-curto",
+     "agachamento-sumo"
+    ]
+   },
+   {
+    "dia": 14,
+    "semana": 2,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 15,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "passada-lateral",
+     "coice",
+     "agachamento-pausa",
+     "aviao",
+     "afundo-alternado",
+     "ponte-abertura",
+     "agachamento-livre"
+    ]
+   },
+   {
+    "dia": 16,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "remada-curvada",
+     "flexao-parede",
+     "flexao-joelhos",
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa"
+    ]
+   },
+   {
+    "dia": 17,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "extensao-lombar",
+     "escalador-lento",
+     "anjo-parede",
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar"
+    ]
+   },
+   {
+    "dia": 18,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 19,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "afundo-alternado",
+     "soco-alternado",
+     "agachamento-livre",
+     "rosca-garrafa",
+     "afundo-tras",
+     "remada-curvada",
+     "agachamento-sumo"
+    ]
+   },
+   {
+    "dia": 20,
+    "semana": 3,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "ponte-abertura",
+     "soco-alternado",
+     "inseto-morto",
+     "agachamento-sumo",
+     "desenvolvimento-garrafa",
+     "nadador",
+     "coice"
+    ]
+   },
+   {
+    "dia": 21,
+    "semana": 3,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 22,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Pernas",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "aviao",
+     "afundo-alternado",
+     "ponte-abertura",
+     "agachamento-livre",
+     "ponte-unilateral",
+     "afundo-tras",
+     "fire-hydrant"
+    ]
+   },
+   {
+    "dia": 23,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "triceps-parede",
+     "soco-alternado",
+     "circulo-bracos",
+     "rosca-garrafa",
+     "desenvolvimento-garrafa",
+     "remada-curvada",
+     "flexao-parede"
+    ]
+   },
+   {
+    "dia": 24,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Core",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "inseto-morto",
+     "abdominal-curto",
+     "prancha",
+     "toque-calcanhar",
+     "nadador",
+     "prancha-lateral",
+     "perdigueiro"
+    ]
+   },
+   {
+    "dia": 25,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   },
+   {
+    "dia": 26,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Pernas e braços",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "ponte-unilateral",
+     "desenvolvimento-garrafa",
+     "fire-hydrant",
+     "flexao-parede",
+     "ponte-marcha",
+     "triceps-parede",
+     "coice"
+    ]
+   },
+   {
+    "dia": 27,
+    "semana": 4,
+    "tipo": "treino",
+    "titulo": "Corpo todo",
+    "trabalho": 40,
+    "descanso": 20,
+    "circuito": [
+     "afundo-tras",
+     "desenvolvimento-garrafa",
+     "toque-calcanhar",
+     "coice",
+     "flexao-joelhos",
+     "toque-ombro",
+     "afundo-alternado"
+    ]
+   },
+   {
+    "dia": 28,
+    "semana": 4,
+    "tipo": "descanso",
+    "titulo": "Descanso com alongamento"
+   }
+  ],
+  "aquecimento": true,
+  "material": "Duas garrafas de água de 500 ml e uma cadeira firme."
+ }
+}
