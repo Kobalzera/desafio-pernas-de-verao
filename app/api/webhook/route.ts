@@ -38,7 +38,7 @@ export async function POST(req: Request) {
   if (p.produtos.includes("desafio") && p.quiz) {
     try {
       const arq = `${arquivoPlano(p.quiz.nivel, p.quiz.joelho)}.pdf`;
-      attachments.push({ filename: "desafio-pernas-de-verao.pdf", content: (await readFile(path.join(process.cwd(), "conteudo/pdfs", arq))).toString("base64") });
+      attachments.push({ filename: "desafio-pernas-de-verao.pdf", content: (await readFile(path.join(process.cwd(), "entregaveis", arq))).toString("base64") });
     } catch { console.error("Webhook: PDF não encontrado, enviando só o link"); }
   }
   const r = await fetch("https://api.resend.com/emails", {

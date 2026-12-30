@@ -15,7 +15,7 @@ export async function GET(req: NextRequest) {
   if (!acesso.p.some((p) => PRODUTOS[p]?.arquivos.some((a) => a.id === id))) return new Response("Arquivo não disponível.", { status: 404 });
   const nome = id === "plano" ? arquivoPlano(lerNivel(q.get("nivel") ?? acesso.n), q.get("joelho") === "1") : id;
   try {
-    const buf = await readFile(path.join(process.cwd(), "conteudo/pdfs", `${nome}.pdf`));
+    const buf = await readFile(path.join(process.cwd(), "entregaveis", `${nome}.pdf`));
     return new Response(new Uint8Array(buf), { headers: { "Content-Type": "application/pdf", "Content-Disposition": `attachment; filename="${nome}.pdf"`, "Cache-Control": "private, no-store" } });
   } catch { return new Response("Arquivo ainda não gerado.", { status: 404 }); }
 }

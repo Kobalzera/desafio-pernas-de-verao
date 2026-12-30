@@ -30,7 +30,7 @@ node --env-file-if-exists=.env.local scripts/token-demo.mjs 2 0
 |---|---|
 | `/` | Quiz: 8 perguntas e o carregamento |
 | `/resultado?nivel=1`, `2` ou `3` | Página de vendas |
-| `/upsell`, `/downsell`, `/obrigado` | Pós-compra |
+| `/oferta-especial` (upsell), `/ultima-chance` (downsell), `/obrigado` | Pós-compra |
 | `/plano?token=...` | Área da aluna |
 | `/privacidade`, `/termos` | Modelos. Peça revisão jurídica |
 | `/api/webhook` | Recebe a venda e envia o e-mail |
@@ -70,7 +70,7 @@ Todas estão explicadas em `.env.example`. As que começam com `NEXT_PUBLIC_` en
 
 `npm run planos` refaz `planos.json` e `planos-extras.json` e apaga o que você editou neles à mão.
 
-`npm run pdfs` usa o Google Chrome instalado e avisa se algum texto vazar da página. Se ele não achar o Chrome, defina `CHROME_PATH`.
+Os PDFs ficam em `entregaveis/`. `npm run pdfs` usa o Google Chrome instalado e avisa se algum texto vazar da página. Se ele não achar o Chrome, defina `CHROME_PATH`.
 
 ## Imagens
 

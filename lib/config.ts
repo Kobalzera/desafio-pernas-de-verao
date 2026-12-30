@@ -9,10 +9,12 @@ export const OFERTA = {
 };
 export const reais = (v: number) => "R$ " + (Number.isInteger(v) ? String(v) : v.toFixed(2).replace(".", ","));
 
+/** "#" ou vazio = link ainda não definido. */
+const link = (v: string | undefined) => (v && v.trim() !== "#" ? v.trim() : "");
 export const LINKS = {
-  checkout: process.env.NEXT_PUBLIC_CHECKOUT_URL ?? "",
-  upsell: process.env.NEXT_PUBLIC_UPSELL_URL ?? "",
-  downsell: process.env.NEXT_PUBLIC_DOWNSELL_URL ?? "",
+  checkout: link(process.env.NEXT_PUBLIC_CHECKOUT_URL),
+  upsell: link(process.env.NEXT_PUBLIC_UPSELL_URL),
+  downsell: link(process.env.NEXT_PUBLIC_DOWNSELL_URL),
 };
 export const PARAM_QUIZ = process.env.NEXT_PUBLIC_PARAM_QUIZ || "src";
 export const PIXEL_ID = process.env.NEXT_PUBLIC_PIXEL_ID ?? "";

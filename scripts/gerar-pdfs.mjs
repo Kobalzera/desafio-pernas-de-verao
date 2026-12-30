@@ -1,4 +1,4 @@
-// Gera todos os PDFs em conteudo/pdfs a partir dos arquivos de data/.
+// Gera todos os PDFs em entregaveis a partir dos arquivos de data/.
 // Precisa de um Chrome instalado. Se ele não for achado: CHROME_PATH="/caminho/do/chrome" npm run pdfs
 import fs from "node:fs";
 import { chromium } from "playwright-core";
@@ -74,9 +74,9 @@ const motivacao = () => { const m = bonus.motivacao; rod = m.titulo; return mont
   pag(`<h1>A sua playlist de 10 minutos</h1><table><tr><th>Momento</th><th>Ritmo</th><th>Clima</th></tr>${m.playlist.map((p) => `<tr><td>${e(p.momento)}</td><td>${e(p.ritmo)}</td><td>${e(p.clima)}</td></tr>`).join("")}</table><p>${e(m.playlistComo)}</p>${m.linkPlaylist ? `<p><b>Playlist pronta:</b> ${e(m.linkPlaylist)}</p>` : ""}<h2>As minhas músicas</h2><table>${Array.from({ length: 12 }, (_, i) => `<tr><td style="width:12mm">${i + 1}</td><td></td></tr>`).join("")}</table>`)]); };
 
 const saidas = {};
-for (const n of [1, 2, 3]) for (const j of [false, true]) saidas[`plano-nivel-${n}${j ? "-joelho" : ""}`] = () => planoPrincipal(n, j);
-Object.assign(saidas, { "treino-5-minutos": cincoMin, "calendario-28-dias": calendario, "roteiro-motivacao": motivacao, "abdomen-postura": () => planoExtra("abdomen-postura", "prancha"), "mini-band": () => planoExtra("mini-band", "band-agachamento"), "verao-completo": () => planoExtra("verao-completo", "soco-alternado"), "proximas-4-semanas": () => planoExtra("proximas-4-semanas", "desenvolvimento-garrafa") });
-fs.mkdirSync(R("conteudo/pdfs"), { recursive: true });
+for (const n of [1, 2, 3]) for (const j of [false, true]) saidas[`desafio-pernas-de-verao-nivel-${n}${j ? "-joelho" : ""}`] = () => planoPrincipal(n, j);
+Object.assign(saidas, { "bonus-1-treino-5-minutos": cincoMin, "bonus-2-calendario-28-dias": calendario, "bonus-3-roteiro-motivacao": motivacao, "order-bump-1-abdomen-postura": () => planoExtra("abdomen-postura", "prancha"), "order-bump-2-mini-band": () => planoExtra("mini-band", "band-agachamento"), "upsell-verao-completo": () => planoExtra("verao-completo", "soco-alternado"), "downsell-proximas-4-semanas": () => planoExtra("proximas-4-semanas", "desenvolvimento-garrafa") });
+fs.mkdirSync(R("entregaveis"), { recursive: true });
 const nav = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: "chrome" });
 const p = await nav.newPage(); let vazou = 0;
 for (const [nome, f] of Object.entries(saidas)) {
@@ -87,7 +87,7 @@ for (const [nome, f] of Object.entries(saidas)) {
     for (const x of s.querySelectorAll(".ex")) if (x.scrollHeight > x.clientHeight + 2) out.push(`pág. ${i + 1}: ${x.querySelector("h3").textContent}`);
     return out; }));
   if (ruins.length) { vazou++; console.warn("  TEXTO VAZANDO", nome, ruins); }
-  await p.pdf({ path: R(`conteudo/pdfs/${nome}.pdf`).pathname, preferCSSPageSize: true, printBackground: true });
-  console.log(nome, Math.round(fs.statSync(R(`conteudo/pdfs/${nome}.pdf`)).size / 1024) + " KB");
+  await p.pdf({ path: R(`entregaveis/${nome}.pdf`).pathname, preferCSSPageSize: true, printBackground: true });
+  console.log(nome, Math.round(fs.statSync(R(`entregaveis/${nome}.pdf`)).size / 1024) + " KB");
 }
 await nav.close(); if (vazou) process.exitCode = 1;

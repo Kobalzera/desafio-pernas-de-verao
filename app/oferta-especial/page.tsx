@@ -11,6 +11,6 @@ export default function Upsell() {
     <Imagem nome="mockup-verao-completo" alt="Plano Verão Completo em PDF" w={1600} h={1200} prioridade />
     <ul className="lista"><li>56 dias planejados: 40 treinos e 16 dias de descanso com alongamento</li><li>Um dia para cada parte: pernas, braços, core e corpo todo</li><li>Só pede duas garrafas de água e uma cadeira firme</li></ul>
     <p className="preco"><strong>{reais(OFERTA.upsell.preco)}</strong><span>pagamento único</span></p>
-    <BotoesOferta url={LINKS.upsell} variavel="NEXT_PUBLIC_UPSELL_URL" texto="QUERO MAIS 8 SEMANAS" recusar="Não, quero só o desafio de 28 dias" para="/downsell" nome={OFERTA.upsell.nome} valor={OFERTA.upsell.preco} />
+    <BotoesOferta url={LINKS.upsell} variavel="NEXT_PUBLIC_UPSELL_URL" texto="QUERO MAIS 8 SEMANAS" recusar="Não, quero só o desafio de 28 dias" para="/ultima-chance" nome={OFERTA.upsell.nome} valor={OFERTA.upsell.preco} />
     <p className="miudo">Garantia de 7 dias. Dizer não aqui não muda nada na sua compra.</p></main><Rodape /></>;
 }

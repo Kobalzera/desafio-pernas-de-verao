@@ -33,10 +33,10 @@ Ligue Cartão, Pix e Boleto em cada bump. Sem isso a Payt não salva. No checkou
 
 ## 3. Upsell e downsell
 
-O site já tem `/upsell`, `/downsell` e `/obrigado`.
+O site já tem `/oferta-especial`, `/ultima-chance` e `/obrigado`.
 
 - **Compra com um clique:** use a página de upsell da própria Payt, com o texto abaixo.
-- **Páginas do site:** redirecione o pós-compra para `https://SEU-DOMINIO/upsell` e coloque os checkouts em `NEXT_PUBLIC_UPSELL_URL` e `NEXT_PUBLIC_DOWNSELL_URL`. A pessoa paga de novo, o que costuma reduzir a aceitação.
+- **Páginas do site:** redirecione o pós-compra para `https://SEU-DOMINIO/oferta-especial` e coloque os checkouts em `NEXT_PUBLIC_UPSELL_URL` e `NEXT_PUBLIC_DOWNSELL_URL`. A pessoa paga de novo, o que costuma reduzir a aceitação.
 
 Upsell na Payt: "{first_name}, e depois do dia 28? O Verão Completo traz mais 8 semanas de treinos de 10 minutos, com pernas, braços e core. R$ 27, pagamento único. O acesso chega por e-mail."
 
@@ -71,4 +71,4 @@ Depois de salvar, recarregue e confira tudo.
 
 ## 6. Área de membros da Payt
 
-É opcional: o site já entrega timer, plano e PDFs. Se quiser usar as duas, crie um curso por produto e suba os PDFs de `conteudo/pdfs/`. Todos têm menos de 3,8 MB. Como a Payt tem um arquivo por aula, suba os 3 níveis e as 3 versões para o joelho em aulas separadas.
+É opcional: o site já entrega timer, plano e PDFs. Se quiser usar as duas, crie um curso por produto e suba os PDFs de `entregaveis/`. Todos têm menos de 3,8 MB. Como a Payt tem um arquivo por aula, suba os 3 níveis e as 3 versões para o joelho em aulas separadas.
